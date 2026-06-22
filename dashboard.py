@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 import os
 
-# PAGE CONFIG
 
 st.set_page_config(
     page_title="HCI Analytics Dashboard",
@@ -12,7 +11,6 @@ st.set_page_config(
 
 st.title("📊 HCI Experiment Analytics Dashboard")
 
-# LOAD DATA
 
 file_path = "data/results_sample.csv"
 
@@ -70,7 +68,6 @@ with col4:
         f"{avg_time} sec"
     )
 
-# STATIC VS ADAPTIVE
 
 st.markdown("---")
 st.header("Static vs Adaptive")
@@ -107,7 +104,6 @@ if "mode" in df.columns:
         use_container_width=True
     )
 
-# DIFFICULTY ANALYSIS
 
 st.markdown("---")
 st.header("Difficulty Analysis")
@@ -148,7 +144,6 @@ if "difficulty" in df.columns:
         use_container_width=True
     )
 
-# HINT ANALYSIS
 
 st.markdown("---")
 st.header("Hint Usage")
@@ -229,7 +224,6 @@ st.dataframe(
     use_container_width=True
 )
 
-# RAW DATASET
 
 st.markdown("---")
 st.header("Raw Dataset")
@@ -239,7 +233,6 @@ st.dataframe(
     use_container_width=True
 )
 
-# DOWNLOAD DATASET
 
 st.download_button(
     label="📥 Download Dataset",
