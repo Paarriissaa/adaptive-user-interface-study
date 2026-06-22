@@ -1,0 +1,9 @@
+__pycache__/
+
+data/results.csv
+
+data/results.xlsx
+
+.venv/
+
+.vscode/
