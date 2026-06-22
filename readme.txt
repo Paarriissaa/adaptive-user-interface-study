@@ -50,7 +50,7 @@ The Adaptive User Interface Study wants to know if adaptive interfaces can:
 
 * Easy tasks
 
-* tasks
+* Medium tasks
 
 * Hard tasks
 
@@ -195,8 +195,6 @@ data/results_sample.csv
 ---
 
 # How The Project Is Organized
-
-```text id="Ali"
 
 Adaptive-User-Interface-Study/
 
